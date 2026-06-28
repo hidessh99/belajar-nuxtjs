@@ -1,0 +1,2 @@
+# belajar-nuxtjs
+Belaajr nuxtjs
